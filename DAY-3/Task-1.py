@@ -1,14 +1,14 @@
 import pprint
 
-networks = {} # empty dict
+networks = {}
 
-with open('network.cfg','r') as fobj: # open a network.cfg file
-  for var in fobj.readlines(): # read line by line
-    var = var.strip() # remove \n
-    K,V = var.split('=') # split each line into multiple values
+with open('network.cfg','r') as fobj:
+  for var in fobj.readlines():
+    var = var.strip() 
+    K,V = var.split('=')
     networks[K] = V
 
-pprint.pprint(networks) # display network
+pprint.pprint(networks)
 
 # update
 networks['onboot'] = 'true'
