@@ -1,0 +1,14 @@
+2026-12-11 15:39:13,395 INFO Starting pipeline for data\sample_customers.csv
+2026-12-11 15:39:13,410 INFO Completed: total=18 clean=8 rejected=10 duplicates=3
+2026-12-11 15:40:14,766 INFO Starting pipeline for data\sample_customers.csv
+2026-12-11 15:40:14,779 INFO Completed: total=18 clean=8 rejected=10 duplicates=3
+2026-12-14 09:52:10,207 INFO Starting pipeline for data\sample_customers.csv
+2026-12-14 09:52:10,399 INFO Completed: total=34 clean=23 rejected=11 duplicates=3
+2026-12-14 10:13:21,089 INFO Starting pipeline for data\sample_customers.csv
+2026-12-14 10:13:21,089 INFO Completed: total=34 clean=23 rejected=11 duplicates=3
+2026-12-14 10:15:34,011 INFO Starting pipeline for data\sample_customers.csv
+2026-12-14 10:15:34,027 INFO Completed: total=34 clean=23 rejected=11 duplicates=3
+2026-12-14 10:16:32,965 INFO Starting pipeline for data\sample_customers.csv
+2026-12-14 10:16:32,980 INFO Completed: total=34 clean=23 rejected=11 duplicates=3
+2026-12-14 10:46:20,310 INFO Starting pipeline for data\sample_customers.csv
+2026-12-14 10:46:20,326 INFO Completed: total=28 clean=17 rejected=11 duplicates=3

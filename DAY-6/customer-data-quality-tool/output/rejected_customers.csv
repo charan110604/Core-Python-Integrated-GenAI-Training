@@ -1,0 +1,12 @@
+customer_id,name,email,phone,city,date_of_registration,rejection_reason
+C009,Ivan Moore,,2025550109,Dallas,2024-06-11,missing_email
+C010,Julia Reed,julia-at-example.com,2025550110,Phoenix,2024-07-14,invalid_email_format
+C011,Kai Young,kai.young@example.com,12345,Atlanta,2024-05-09,invalid_phone_format
+C012,Lena Scott,lena.scott@example.com,2025550112,Orlando,2026-02-30,invalid_date
+c001,Mason Hall,mason.hall@example.com,2025550113,Denver,2024-09-10,duplicate_customer_id
+C014,Nina Turner,ALICE.MORGAN@EXAMPLE.COM,2025550114,Boston,2025-02-01,duplicate_email
+C015,Oscar Ward,oscar.ward@example.com,202 555 0103,Austin,2024-04-08,duplicate_phone
+C016,,paula.price@example.com,2025550116,Seattle,2025-05-06,missing_name
+C017,Quinn Adams,quinn.adams@example.com,2025550117,,2024-12-15,missing_city
+C018,Rosa Baker,rosa.baker@example.com,2025550118,Miami,not-a-date,invalid_date
+customer_id,name,email,phone,city,date_of_registration,invalid_email_format;invalid_phone_format;invalid_date

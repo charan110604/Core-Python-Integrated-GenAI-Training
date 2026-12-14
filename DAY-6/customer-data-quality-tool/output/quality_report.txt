@@ -1,0 +1,16 @@
+Customer Data Quality Report
+Total records read: 28
+Total valid/clean records: 17
+Total rejected records: 11
+Rejected records by reason:
+  duplicate_customer_id: 1
+  duplicate_email: 1
+  duplicate_phone: 1
+  invalid_date: 3
+  invalid_email_format: 2
+  invalid_phone_format: 2
+  missing_city: 1
+  missing_email: 1
+  missing_name: 1
+Duplicate records detected: 3
+Overall data quality pass rate: 60.71%

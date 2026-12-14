@@ -1,0 +1,29 @@
+customer_id,name,email,phone,city,date_of_registration
+C001,Alice Morgan,alice.morgan@example.com,2025550101,Washington,2024-01-15
+C002,Ben Carter,ben.carter@example.com,+1 (202) 555-0102,Boston,2024-02-20
+C003,Chloe Davis,chloe.davis@example.com,202-555-0103,Seattle,2023-08-12
+C004,Daniel Green,daniel.green@example.com,(202) 555-0104,Denver,2025-03-01
+C005,Emily Chen,emily.chen@example.com,2025550105,Austin,2024-11-30
+C006,Farah Ali,farah.ali@example.com,2025550106,Miami,2025-04-05
+C007,George King,george.king@example.com,2025550107,Chicago,2023-12-01
+C008,Hannah Lee,hannah.lee@example.com,2025550108,Portland,2025-01-22
+C009,Ivan Moore,,2025550109,Dallas,2024-06-11
+C010,Julia Reed,julia-at-example.com,2025550110,Phoenix,2024-07-14
+C011,Kai Young,kai.young@example.com,12345,Atlanta,2024-05-09
+C012,Lena Scott,lena.scott@example.com,2025550112,Orlando,2026-02-30
+c001 ,Mason Hall,mason.hall@example.com,2025550113,Denver,2024-09-10
+C014,Nina Turner, ALICE.MORGAN@EXAMPLE.COM ,2025550114,Boston,2025-02-01
+C015,Oscar Ward,oscar.ward@example.com,202 555 0103,Austin,2024-04-08
+C016,,paula.price@example.com,2025550116,Seattle,2025-05-06
+C017,Quinn Adams,quinn.adams@example.com,2025550117,,2024-12-15
+C018,Rosa Baker,rosa.baker@example.com,2025550118,Miami,not-a-date
+customer_id,name,email,phone,city,date_of_registration
+CUST-1001,Aarav Sharma,aarav.sharma@example.com,+91-98450-11201,Bengaluru,2025-01-14
+CUST-1002,Maya Lin,maya.lin@example.com,+1-415-555-0142,San Francisco,2025-01-29
+CUST-1003,Liam O'Connor,liam.oconnor@example.com,+353-87-555-0198,Dublin,2025-02-08
+CUST-1004,Priya Nair,priya.nair@example.com,+91-98201-33490,Mumbai,2025-02-19
+CUST-1005,Mateo Silva,mateo.silva@example.com,+34-612-555-0164,Madrid,2025-03-03
+CUST-1006,Hannah Brooks,hannah.brooks@example.com,+44-7700-900412,London,2025-03-17
+CUST-1007,Rohan Verma,rohan.verma@example.com,+91-98111-78234,New Delhi,2025-04-02
+CUST-1008,Chloe Dubois,chloe.dubois@example.com,+33-6-55-55-0183,Lyon,2025-04-15
+CUST-1009,Kenji Takahashi,kenji.takahashi@example.com,+81-90-5555-0129,Osaka,2025-05-01
